@@ -1,5 +1,5 @@
 ---
-name: markitdown_convert
+name: markitdown-convert
 description: Convert PDF/Word/Excel/PowerPoint/HTML files to Markdown with Microsoft MarkItDown installed locally, to save tokens when reading documents. Use when Abdelrhman sends a document or asks to convert a file to Markdown.
 ---
 
